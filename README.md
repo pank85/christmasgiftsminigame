@@ -75,7 +75,7 @@ app/src/main/
 ## 🛠️ Tech Stack & Requirements
 
 - **Language:** Java (Java 21 toolchain)
-- **Android SDK:** `minSdk 24` · `compileSdk 35` · `targetSdk 35`
+- **Android SDK:** `minSdk 24` · `compileSdk 36` · `targetSdk 36`
 - **Application ID:** `com.pank.christmasgifts`
 - **UI & Rendering:** Android `View` + `Canvas`, `AppCompat`, Material Components, `PreferenceManager`
 
